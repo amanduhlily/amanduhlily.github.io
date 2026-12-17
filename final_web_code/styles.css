@@ -35,4 +35,10 @@ iframe{
 
 }
 
-@media (max-width: 600px) 
+@media (max-width: 600px){
+	.container {
+		display:flex;
+		gap:20px;
+	}
+
+}
