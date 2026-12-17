@@ -35,10 +35,10 @@ iframe{
 
 }
 
-@media (max-width: 600px){
-	.container {
-		display:flex;
-		gap:20px;
+@media (max-width: 600px)
+{
+	.copy{
+		margin-left: 20px;
+		margin-right: 20px;
 	}
-
 }
