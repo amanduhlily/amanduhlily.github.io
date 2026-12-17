@@ -28,7 +28,6 @@ figcaption{
 }
 
 iframe{
-	width:600px;
 	display:block;
 	margin:0 auto;
 	margin-top:30px;
@@ -36,10 +35,10 @@ iframe{
 
 }
 
-@media (max-width: 100%)
+@media (max-width: 767px)
 {
 	.copy{
-		margin-left: 20px !important;
-		margin-right: 20px !important;
+		margin-left: 20px;
+		margin-right: 20px;
 	}
 }
