@@ -24,6 +24,7 @@ figcaption{
 	font-size: 17px;
 	margin-top:30px;
 	margin-botton:30px;
+	max-width:100%;
 }
 
 iframe{
@@ -34,4 +35,4 @@ iframe{
 
 }
 
-@media (max-width: 100%) 
+@media (max-width: 600px) 
