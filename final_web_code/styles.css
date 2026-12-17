@@ -25,6 +25,7 @@ figcaption{
 	margin-top:30px;
 	margin-botton:30px;
 	max-width:100%;
+	
 }
 
 iframe{
@@ -35,10 +36,10 @@ iframe{
 
 }
 
-@media only screen and (max-width: 767px)
+@media (max-width: 600px)
 {
 	.copy{
-		margin-left: 20px;
-		margin-right: 20px;
+		flex-direction:column;
+		font-size:16px;
 	}
 }
